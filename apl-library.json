@@ -1,0 +1,20 @@
+{
+  "name": "rdflib",
+  "package": "rdflib",
+  "version": "1.0.0",
+  "title": "مكتبة rdflib — مكتبة rdflib للغة APL للغة APL",
+  "description": "مكتبة rdflib للغة APL. كلمات عربية للغة APL تلف حزمة rdflib.",
+  "entry": "rdflib_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "rdflib"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "rdflib"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-rdflib"
+}
