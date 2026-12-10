@@ -3,7 +3,7 @@
  "package": "rdflib",
  "version": "1.0.0",
  "title": "مكتبة rdflib للغة APL",
- "description": "مكتبة rdflib للغة APL. كلمات عربية للغة APL تلف حزمة rdflib.",
+ "description": "معالجة بيانات RDF والاستعلام عنها بأسماء عربية: الرسوم والمسارات.",
  "entry": "rdflib_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
